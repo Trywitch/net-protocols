@@ -50,15 +50,12 @@ sequenceDiagram
 - Между TCP и HTTP появляется TLS: Client Hello → Server Hello и сертификат → Finished.
 - HTTP-запрос и ответ едут внутри TLS-записей.
 
-Подробнее: [HTTPS](../../04-veb/https.md) и [TLS/SSL](../../07-bezopasnost/tls.md).
-
 ## Связи
 
 - [DNS](../03-web/dns.md) — шаг 1–2.
 - [TCP](../02-transport/tcp.md) — шаг 3.
 - [HTTP](../03-web/http.md) — шаг 4.
 - [OSI](../01-osnovy/osi.md) — почему шаги идут именно в таком порядке.
-- Полная версия: [путь запроса](../../01-osnovy/02-put-zaprosa.md).
 
 ## Что запомнить
 
@@ -69,4 +66,4 @@ sequenceDiagram
 
 ---
 
-[← DNS](../03-web/dns.md) · [Краткая версия](../README.md)
+[← DNS](../03-web/dns.md) · [К содержанию](../README.md)

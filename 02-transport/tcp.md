@@ -57,11 +57,10 @@ sequenceDiagram
 
 ## Связи
 
-- [IP](../../02-infrastruktura/ip.md) — TCP работает поверх IP.
+- IP — TCP работает поверх IP.
 - [HTTP](../03-web/http.md) — едет внутри TCP.
-- [TLS/SSL](../../07-bezopasnost/tls.md) — встраивается между TCP и приложением.
-- [UDP](../../03-transport/udp.md) — альтернатива без гарантий доставки.
-- Полная версия: [TCP — 6 шагов и 14 пакетов](../../03-transport/tcp.md).
+- TLS/SSL — встраивается между TCP и приложением.
+- UDP — альтернатива без гарантий доставки.
 
 ## Что запомнить
 
@@ -72,4 +71,4 @@ sequenceDiagram
 
 ---
 
-[← OSI](../01-osnovy/osi.md) · [Краткая версия](../README.md) · [HTTP →](../03-web/http.md)
+[← OSI](../01-osnovy/osi.md) · [К содержанию](../README.md) · [HTTP →](../03-web/http.md)

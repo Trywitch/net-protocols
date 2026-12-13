@@ -64,13 +64,12 @@ flowchart LR
 
 ## Связи
 
-- [UDP](../../03-transport/udp.md) — основной транспорт DNS.
+- UDP — основной транспорт DNS.
 - [TCP](../02-transport/tcp.md) — для больших ответов и передачи зон.
 - [HTTP](http.md) — следующий шаг после получения адреса.
-- [DHCP](../../02-infrastruktura/dhcp.md) — сообщает клиенту адрес DNS-сервера.
-- [DoH](../../05-imena/doh.md) — DNS внутри HTTPS.
-- [DNSSEC](../../05-imena/dnssec.md) — подписи, защищающие от подмены.
-- Полная версия: [DNS — 5 шагов и 8 пакетов](../../05-imena/dns.md).
+- DHCP — сообщает клиенту адрес DNS-сервера.
+- DoH — DNS внутри HTTPS.
+- DNSSEC — подписи, защищающие от подмены.
 
 ## Что запомнить
 
@@ -81,4 +80,4 @@ flowchart LR
 
 ---
 
-[← HTTP](http.md) · [Краткая версия](../README.md) · [Путь пакета →](../04-packet-flow/packet-flow.md)
+[← HTTP](http.md) · [К содержанию](../README.md) · [Путь пакета →](../04-packet-flow/packet-flow.md)

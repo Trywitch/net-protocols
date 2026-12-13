@@ -43,8 +43,6 @@ flowchart LR
 - [TCP](../02-transport/tcp.md) — уровень 4, сегменты и порты.
 - [HTTP](../03-web/http.md) — уровень 7, сообщения запроса и ответа.
 - [DNS](../03-web/dns.md) — уровень 7, обычно поверх UDP.
-- Полная версия: [модель OSI с деталями](../../01-osnovy/01-osi.md) ·
-  [путь запроса](../../01-osnovy/02-put-zaprosa.md).
 
 ## Что запомнить
 
@@ -55,4 +53,4 @@ flowchart LR
 
 ---
 
-[← Краткая версия](../README.md) · [TCP →](../02-transport/tcp.md)
+[← К содержанию](../README.md) · [TCP →](../02-transport/tcp.md)

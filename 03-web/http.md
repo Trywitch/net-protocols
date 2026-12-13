@@ -67,10 +67,9 @@ Content-Length: 12544
 
 - [DNS](dns.md) — превращает имя из URL в IP-адрес.
 - [TCP](../02-transport/tcp.md) — транспорт для HTTP/1.1 и HTTP/2.
-- [HTTPS](../../04-veb/https.md) — тот же HTTP внутри TLS.
-- [QUIC](../../03-transport/quic.md) — транспорт для HTTP/3.
-- [Прокси](../../08-proksi/proxy.md) — может принимать запросы за клиента.
-- Полная версия: [HTTP — 5 шагов и 7 пакетов](../../04-veb/http.md).
+- HTTPS — тот же HTTP внутри TLS.
+- QUIC — транспорт для HTTP/3.
+- Прокси — может принимать запросы за клиента.
 
 ## Что запомнить
 
@@ -81,4 +80,4 @@ Content-Length: 12544
 
 ---
 
-[← TCP](../02-transport/tcp.md) · [Краткая версия](../README.md) · [DNS →](dns.md)
+[← TCP](../02-transport/tcp.md) · [К содержанию](../README.md) · [DNS →](dns.md)
