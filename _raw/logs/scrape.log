@@ -1,0 +1,41 @@
+protocols: 39
+[01/39] OK HTTP — steps: 5, packets: 7
+[02/39] OK HTTPS — steps: 6, packets: 11
+[03/39] OK WebSocket — steps: 6, packets: 11
+[04/39] OK WebRTC — steps: 8, packets: 20
+[05/39] OK SIP — steps: 6, packets: 21
+[06/39] OK RTSP — steps: 6, packets: 18
+[07/39] OK RTMP — steps: 6, packets: 16
+[08/39] OK QUIC — steps: 6, packets: 10
+[09/39] OK TCP — steps: 6, packets: 14
+[10/39] OK UDP — steps: 5, packets: 11
+[11/39] OK IP — steps: 5, packets: 6
+[12/39] OK BGP — steps: 8, packets: 13
+[13/39] OK IPv6 — steps: 6, packets: 6
+[14/39] OK DNS — steps: 5, packets: 8
+[15/39] OK DNS over HTTPS — steps: 5, packets: 10
+[16/39] OK DNSSEC — steps: 6, packets: 8
+[17/39] OK DHCP — steps: 6, packets: 6
+[18/39] OK ICMP — steps: 6, packets: 10
+[19/39] OK IGMP — steps: 6, packets: 26
+[20/39] OK NTP — steps: 5, packets: 2
+[21/39] OK Ethernet — steps: 6, packets: 12
+[22/39] OK PPPoE — steps: 6, packets: 19
+[23/39] OK Wi-Fi — steps: 5, packets: 12
+[24/39] OK WPA3 — steps: 5, packets: 11
+[25/39] OK RADIUS — steps: 8, packets: 21
+[26/39] OK Captive Portal — steps: 6, packets: 19
+[27/39] OK SMTP — steps: 6, packets: 36
+[28/39] OK POP3 — steps: 5, packets: 21
+[29/39] OK IMAP — steps: 5, packets: 18
+[30/39] OK FTP — steps: 6, packets: 24
+[31/39] OK SMB — steps: 8, packets: 17
+[32/39] OK SSH — steps: 6, packets: 29
+[33/39] OK TLS/SSL — steps: 6, packets: 14
+[34/39] OK HTTP Proxy — steps: 7, packets: 17
+[35/39] OK SOCKS5 — steps: 4, packets: 14
+[36/39] OK Reverse Proxy — steps: 6, packets: 13
+[37/39] OK WireGuard — steps: 6, packets: 7
+[38/39] OK IPsec — steps: 6, packets: 8
+[39/39] OK Modbus — steps: 6, packets: 11
+DONE: 39 ok, 0 failed

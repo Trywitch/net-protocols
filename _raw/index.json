@@ -1,0 +1,352 @@
+{
+  "protos": [
+    {
+      "name": "HTTP",
+      "full": "Hypertext Transfer Protocol",
+      "group": "application",
+      "lesson": "http"
+    },
+    {
+      "name": "HTTPS",
+      "full": "Защищённый HTTP",
+      "group": "security",
+      "lesson": "https"
+    },
+    {
+      "name": "WebSocket",
+      "full": "Двусторонние веб-сообщения",
+      "group": "application",
+      "lesson": "websocket"
+    },
+    {
+      "name": "WebRTC",
+      "full": "Видеозвонки в браузере",
+      "group": "application",
+      "lesson": "webrtc"
+    },
+    {
+      "name": "SIP",
+      "full": "Звонки через интернет",
+      "group": "application",
+      "lesson": "sip"
+    },
+    {
+      "name": "RTSP",
+      "full": "Потоки с IP-камер",
+      "group": "application",
+      "lesson": "rtsp"
+    },
+    {
+      "name": "RTMP",
+      "full": "Загрузка трансляций",
+      "group": "application",
+      "lesson": "rtmp"
+    },
+    {
+      "name": "QUIC",
+      "full": "HTTP/3 поверх UDP",
+      "group": "core",
+      "lesson": "quic"
+    },
+    {
+      "name": "TCP",
+      "full": "Transmission Control Protocol",
+      "group": "core",
+      "lesson": "tcp"
+    },
+    {
+      "name": "UDP",
+      "full": "User Datagram Protocol",
+      "group": "core",
+      "lesson": "udp"
+    },
+    {
+      "name": "IP",
+      "full": "Internet Protocol",
+      "group": "core",
+      "lesson": "ip"
+    },
+    {
+      "name": "BGP",
+      "full": "Маршрутизация между сетями",
+      "group": "core",
+      "lesson": "bgp"
+    },
+    {
+      "name": "IPv6",
+      "full": "Адреса и поиск соседей",
+      "group": "core",
+      "lesson": "ipv6"
+    },
+    {
+      "name": "DNS",
+      "full": "Domain Name System",
+      "group": "application",
+      "lesson": "dns"
+    },
+    {
+      "name": "DNS over HTTPS",
+      "full": "Приватные DNS-запросы",
+      "group": "security",
+      "lesson": "doh"
+    },
+    {
+      "name": "DNSSEC",
+      "full": "Подписанные ответы DNS",
+      "group": "security",
+      "lesson": "dnssec"
+    },
+    {
+      "name": "DHCP",
+      "full": "Динамическая настройка узлов",
+      "group": "application",
+      "lesson": "dhcp"
+    },
+    {
+      "name": "ICMP",
+      "full": "Управляющие сообщения интернета",
+      "group": "core",
+      "lesson": "icmp"
+    },
+    {
+      "name": "IGMP",
+      "full": "Мультикаст и телеканалы",
+      "group": "core",
+      "lesson": "igmp"
+    },
+    {
+      "name": "NTP",
+      "full": "Network Time Protocol",
+      "group": "application",
+      "lesson": "ntp"
+    },
+    {
+      "name": "Ethernet",
+      "full": "Кадры и коммутаторы",
+      "group": "core",
+      "lesson": "ethernet"
+    },
+    {
+      "name": "PPPoE",
+      "full": "Вход в широкополосную сеть",
+      "group": "core",
+      "lesson": "pppoe"
+    },
+    {
+      "name": "Wi-Fi",
+      "full": "Подключение к сети (WPA2)",
+      "group": "core",
+      "lesson": "wifi"
+    },
+    {
+      "name": "WPA3",
+      "full": "Wi-Fi Protected Access 3",
+      "group": "security",
+      "lesson": "wpa3"
+    },
+    {
+      "name": "RADIUS",
+      "full": "Корпоративный Wi-Fi с 802.1X",
+      "group": "security",
+      "lesson": "radius"
+    },
+    {
+      "name": "Captive Portal",
+      "full": "Вход в Wi-Fi в отелях и кафе",
+      "group": "application",
+      "lesson": "portal"
+    },
+    {
+      "name": "SMTP",
+      "full": "Simple Mail Transfer Protocol",
+      "group": "application",
+      "lesson": "smtp"
+    },
+    {
+      "name": "POP3",
+      "full": "Post Office Protocol v3",
+      "group": "application",
+      "lesson": "pop3"
+    },
+    {
+      "name": "IMAP",
+      "full": "Доступ к почте в интернете",
+      "group": "application",
+      "lesson": "imap"
+    },
+    {
+      "name": "FTP",
+      "full": "File Transfer Protocol",
+      "group": "application",
+      "lesson": "ftp"
+    },
+    {
+      "name": "SMB",
+      "full": "Общий доступ к файлам Windows",
+      "group": "application",
+      "lesson": "smb"
+    },
+    {
+      "name": "SSH",
+      "full": "Secure Shell",
+      "group": "security",
+      "lesson": "ssh"
+    },
+    {
+      "name": "TLS/SSL",
+      "full": "Transport Layer Security",
+      "group": "security",
+      "lesson": "tls"
+    },
+    {
+      "name": "HTTP Proxy",
+      "full": "Прямой прокси и CONNECT",
+      "group": "application",
+      "lesson": "proxy"
+    },
+    {
+      "name": "SOCKS5",
+      "full": "Прокси Socket Secure",
+      "group": "application",
+      "lesson": "socks"
+    },
+    {
+      "name": "Reverse Proxy",
+      "full": "Разгрузка TLS",
+      "group": "application",
+      "lesson": "reverse"
+    },
+    {
+      "name": "WireGuard",
+      "full": "Современный VPN",
+      "group": "security",
+      "lesson": "wireguard"
+    },
+    {
+      "name": "IPsec",
+      "full": "IKEv2 и ESP",
+      "group": "security",
+      "lesson": "ipsec"
+    },
+    {
+      "name": "Modbus",
+      "full": "Промышленное управление (OT)",
+      "group": "application",
+      "lesson": "modbus"
+    }
+  ],
+  "groups": [
+    {
+      "label": "ВСЕ",
+      "count": "39",
+      "group": "all"
+    },
+    {
+      "label": "ОСНОВЫ",
+      "count": "11",
+      "group": "core"
+    },
+    {
+      "label": "ПРИЛОЖЕНИЯ",
+      "count": "19",
+      "group": "application"
+    },
+    {
+      "label": "БЕЗОПАСНОСТЬ",
+      "count": "9",
+      "group": "security"
+    }
+  ],
+  "osi": [
+    {
+      "layer": "1",
+      "title": "Уровень 1: Физический"
+    },
+    {
+      "layer": "2",
+      "title": "Уровень 2: Канальный"
+    },
+    {
+      "layer": "3",
+      "title": "Уровень 3: Сетевой"
+    },
+    {
+      "layer": "4",
+      "title": "Уровень 4: Транспортный"
+    },
+    {
+      "layer": "5",
+      "title": "Уровень 5: Сеансовый"
+    },
+    {
+      "layer": "6",
+      "title": "Уровень 6: Представления"
+    },
+    {
+      "layer": "7",
+      "title": "Уровень 7: Прикладной"
+    }
+  ],
+  "nodes": [
+    "Интернет",
+    "Клиент",
+    "192.168.1.10",
+    "DNS-резолвер",
+    "8.8.8.8",
+    "Веб-сервер",
+    "203.0.113.10",
+    "Корневой сервер",
+    "198.41.0.4",
+    "Сервер TLD .com",
+    "192.5.6.30",
+    "Авторитетный сервер",
+    "198.51.100.53",
+    "Почтовый сервер",
+    "198.51.100.25",
+    "Прокси",
+    "192.0.2.80",
+    "Сервер приложения",
+    "10.0.0.20",
+    "Файловый сервер",
+    "192.168.1.20",
+    "Маршрутизатор провайдера",
+    "AS 64500",
+    "Транзитный маршрутизатор",
+    "AS 64510",
+    "Маршрутизатор хостинга",
+    "AS 64511",
+    "Коммутатор",
+    "8 портов",
+    "Сервер доступа",
+    "198.51.100.1",
+    "IP-камера",
+    "192.168.1.64",
+    "ТВ-приставка",
+    "192.168.1.30",
+    "Ноутбук собеседника",
+    "192.168.0.23",
+    "Маршрутизатор",
+    "192.168.1.1",
+    "Маршрутизатор собеседника",
+    "198.51.100.200",
+    "ШАГ 2 · РАЗРЕШЕНИЕ DNS",
+    "ШАГ 3 · TCP-СОЕДИНЕНИЕ",
+    "ШАГ 4 · ОБМЕН HTTP",
+    "0.000s",
+    "DNS-ЗАПРОС",
+    "0.012s",
+    "DNS-ОТВЕТ",
+    "0.024s",
+    "SYN",
+    "0.041s",
+    "SYN-ACK",
+    "0.058s",
+    "ACK",
+    "0.058s",
+    "GET /",
+    "0.076s",
+    "200 OK"
+  ],
+  "title": "Protocol Explorer · Learn how the internet works",
+  "url": "https://protocol-explorer-alpha.vercel.app/"
+}
